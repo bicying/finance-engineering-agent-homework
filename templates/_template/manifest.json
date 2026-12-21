@@ -1,0 +1,9 @@
+{
+  "id": "s1",
+  "title": "请替换为本模块名称",
+  "owner": "请填写组员姓名",
+  "version": "1.0.0",
+  "description": "用一句话说明本模块的分析范围。",
+  "dependsOn": [],
+  "feedsTo": []
+}

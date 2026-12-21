@@ -1,0 +1,10 @@
+{
+  "id": "s2",
+  "title": "融资和利率风险敞口方案",
+  "description": "D0 提款融资与 D90 三种偿债路径",
+  "version": "1.0.0",
+  "dependsOn": [
+    "s1"
+  ],
+  "feedsTo": []
+}

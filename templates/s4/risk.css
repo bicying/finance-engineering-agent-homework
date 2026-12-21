@@ -1,0 +1,119 @@
+.s4{color:#314660;font-size:13px;line-height:1.6;min-width:0}
+.s4 p{margin:10px 0;color:#52667d}
+.s4 .rmeta{font-weight:600;margin:0 0 12px}
+.s4 .rwarn{background:#fff6e5;border-left:3px solid #c99741;padding:8px 14px}
+.s4 .rcards,.s4 .rplots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.s4 .rplots{grid-template-columns:repeat(2,minmax(0,1fr))}
+.s4 article,.s4 figure,.s4 details,.s4 .rscroll{background:white;border:1px solid #d9e1ec;border-radius:10px}
+.s4 article{padding:14px 16px;font-size:13px;border-top:3px solid var(--level,#66809e);font-variant-numeric:tabular-nums}
+.s4 [data-level=正常]{--level:#197365}.s4 [data-level=预警]{--level:#a9650a}.s4 [data-level=不满足]{--level:#b53432}
+.s4 article em{float:right;font-style:normal;color:var(--level);font-weight:600}
+.s4 article strong{display:block;font-size:16px;letter-spacing:-.4px;color:#243853}
+.s4 .rscroll{overflow:auto;margin:14px 0;max-width:100%}
+.s4 table{border-collapse:separate;border-spacing:0;white-space:nowrap;width:100%;font-size:12px;table-layout:auto;font-variant-numeric:tabular-nums}
+.s4 :is(td,th){padding:10px 13px;text-align:right;border:0;border-bottom:1px solid #e9edf4;background:#fff;white-space:nowrap}
+.s4 th,.s4 tr:last-child td{background:#eff4fb;color:#304e76;font-weight:600}
+.s4 :is(td,th):first-child{position:sticky;left:0;text-align:left;box-shadow:1px 0 #e3e9f1;font-weight:600}
+.s4 tbody tr:hover td{background:#f1f7fb}
+.s4 figure,.s4 details{margin:12px 0;padding:12px 16px;min-width:0}
+.s4 figcaption,.s4 summary{font-weight:600}
+.s4 figcaption b{margin-left:16px;font-size:11px}
+.s4 svg{display:block;width:100%;max-height:225px;margin:auto;fill:#516580;font-size:12px}
+.s4 button,.s4 input{font:inherit;font-size:12px;border:1px solid #c3d1e2;background:white;color:#284c79;border-radius:6px;padding:6px 12px}
+.s4 button,.s4 summary{cursor:pointer}
+.s4 button{font-weight:600;margin:4px 8px 4px 0}
+.s4 form > button:first-of-type{color:white;background:#265692}
+.s4 form{display:flex;flex-wrap:wrap;gap:10px;align-items:end;padding:14px;background:#ebf1f9;border-radius:10px}
+.s4 label{font-size:13px;flex:1 1 125px}
+.s4 input{display:block;width:100%;margin-top:4px;box-sizing:border-box}
+.s4 form button{margin:0}
+@media(max-width:1050px){.s4 .rplots{grid-template-columns:1fr}}
+@media(max-width:800px){.s4 .rcards{grid-template-columns:1fr}}
+.s4 .block-title{font-size:16px;font-weight:700;line-height:1.45;margin:22px 0 12px}
+.s4 .block-title:first-of-type{margin-top:12px}
+/* S4.01 逐期表 */
+.s4 .rquick{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.s4 .rquick button{margin:0;padding:8px 14px}
+.s4 .rtabs{display:inline-flex;background:#e6edf5;padding:3px;border-radius:8px;gap:3px;flex-wrap:wrap}
+.s4 .rtabs button{margin:0;border:0;background:transparent;color:#52667d;font-size:12px}
+.s4 .rtabs button:is([aria-pressed=true],:hover){background:white;box-shadow:0 1px 4px #193d6221;color:#174c80}
+.s4 [data-sheet][hidden]{display:none}
+.s4 [data-sheet] strong{color:#164c79;font-size:13px;font-variant-numeric:tabular-nums}
+.s4 .rledger{container-type:inline-size;margin:8px 0 12px;border-color:#cddae5;scrollbar-color:#9fb4c8 #edf3f7}
+.s4 .rledger table{font-size:12px;font-variant-numeric:tabular-nums;width:100%;min-width:max-content}
+.s4 .rledger :is(th,td){font-size:clamp(8px,1.23cqw,12px);padding:5px 2px;line-height:1.35;border-bottom:1px solid #dce6ef;border-right:1px solid #e2ebf2}
+.s4 .rledger thead th{background:#193953;color:#fff;text-align:center;position:static;border-color:#506b81;font-weight:600}
+.s4 .rledger thead tr+tr th{background:#28506d}
+.s4 .rledger thead tr:first-child th:first-child,.s4 .rledger tbody th{position:sticky;left:0;text-align:left;z-index:1;padding-left:12px;min-width:12em}
+.s4 .rledger tbody th{background:#ebf2f8;color:#263e57}
+.s4 .rledger td{font-size:clamp(7px,calc(1.23cqw - 1px),11px);color:#9aabb9;font-weight:400;text-align:right}
+.s4 .rledger td.credit{color:#076959;background:#eef8f5}
+.s4 .rledger td.debit{color:#a23936;background:#fdf1f0}
+.s4 .rledger tbody td:nth-child(3n+2){border-right:1px solid #c3d3df}
+.s4 .rledger .compare :is(th,td){background:#e1edf7;font-weight:600;color:#244565}
+.s4 .rledger .total :is(th,td){background:#cfe9e5;font-weight:700;color:#085e58}
+.s4 .rledger tbody tr:hover :is(th,td){background:#fff5dc;color:#253d53}
+.s4 .rcompare{padding:16px 18px 10px}
+.s4 .rcompare figcaption{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.s4 .rcompare svg{max-height:222px;margin-top:8px}
+@media(max-width:850px){.s4 .rcompare{overflow-x:auto}.s4 .rcompare svg{min-width:640px}}
+
+.s4 .reve :is(th,td){padding:5px 10px;text-align:center}
+.s4 .reve tr:last-child td{background:white;font-weight:400}
+.s4 .reve tbody td:first-child{font-weight:600;text-align:left}
+.s4 .reve svg{width:100%;min-width:152px;height:44px}
+.s4 .reve td:nth-child(3){color:#a33b32}
+.s4 .reve td:nth-child(4){color:#06725e}
+.s4 .reve small{display:block;color:#546780;white-space:normal}
+.s4 .revents{display:grid;grid-template-columns:auto 1fr;gap:10px 18px}
+.s4 .revents dt{font-weight:600}
+.s4 .revents dd{margin:0}
+@media(max-width:650px){.s4 .revents{grid-template-columns:1fr;gap:6px}}
+
+.s4 .rmeta,.s4 figcaption,.s4 summary{font-size:13px}
+.s4 p:not(.rmeta),.s4 .revents,.s4 label{font-size:12px}
+.s4 article{font-size:12px;padding:10px 12px}
+.s4 article b{font-size:13px}
+.s4 .rquick button{padding:6px 10px}
+.s4 .rledger th:first-child{white-space:nowrap}
+
+.s4 .rparam{flex:1 1 144px;min-width:0}
+.s4 .rparam sup{vertical-align:super;line-height:0;margin-left:4px}
+.s4 .rparam .rfoot{padding:0;width:18px;height:18px;border-radius:50%;font-size:10px;line-height:16px;color:#265692;background:#fff}
+
+.s4 #stress-help{flex-basis:100%;padding:9px 12px;background:white;border-left:3px solid #315e86;font-size:12px;line-height:1.65}
+
+/* S4 的跳转、标签、脚注与表单统一采用 S2 的交互配色。 */
+#main-content .s4 button:is(:hover,:active,:focus-visible,[aria-expanded="true"]){
+  color:var(--interaction-accent,#bc422b);
+  background:var(--interaction-soft,#fff1eb);
+  border-color:var(--interaction-line,#eeb7a7);
+}
+#main-content .s4 form > button:first-of-type:is(:hover,:active,:focus-visible){
+  color:white;
+  background:var(--interaction-accent,#bc422b);
+  border-color:var(--interaction-accent,#bc422b);
+}
+.s4 button.rcheck{margin:0;padding:2px 9px;background:#edf4fc;color:#244f82;border-color:#b7cce3;text-decoration:underline;text-underline-offset:3px}
+.s4 .rreview{width:min(480px,92vw);max-height:85vh;overflow:auto;border:1px solid #d4dfeb;border-radius:12px;padding:20px 24px;color:#314660;box-shadow:0 14px 50px #19355330}
+.s4 .rreview::backdrop{background:#132b4866}
+.s4 .rreview h3{font-size:16px;margin:0 0 8px}
+.s4 .rreview h4{font-size:13px;margin:14px 0 6px}
+.s4 .rreview dl{background:#f3f7fc;padding:12px 14px;border-radius:8px;margin:0;font-size:12px}
+.s4 .rreview dt{font-weight:700;color:#214d7d}
+.s4 .rreview dd{margin:2px 0 10px}
+.s4 .rreview dd:last-child{margin-bottom:0}
+.s4 .rreview button{display:block;margin:12px 0 0 auto}
+
+/* S4.05 预警状态及核查分工 */
+.s4 .rmonitor [data-level="预警"]{--level:#a14b08;--tint:#fff2dd}
+.s4 .rmonitor [data-level="不满足"]{--level:#a62929;--tint:#fde7e7}
+.s4 .rmonitor article[data-level]{background:var(--tint,#fff)}
+.s4 .rmonitor article strong{color:var(--level,#243853)}
+.s4 .rchecks :is(th,td){vertical-align:middle;padding:8px;text-align:center}
+.s4 .rchecks tr[data-level] td{background:var(--tint,white);font-weight:400}
+.s4 .rchecks tr[data-level] td:nth-child(-n+3){color:var(--level,#304e76);font-weight:600}
+.s4 .rchecks td:last-child span{display:inline-block;padding:4px 7px;border-radius:5px;line-height:1.5}
+.s4 .rchecks td:nth-child(5) span{color:#b12e32;background:transparent;box-shadow:none}
+.s4 .rchecks td:last-child{white-space:normal;min-width:145px;max-width:220px}
+.s4 .rchecks td:last-child span{color:#674b12;background:#fff2bd;box-shadow:0 2px 5px #a87c2238}

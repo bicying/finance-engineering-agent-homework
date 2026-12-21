@@ -1,0 +1,8 @@
+{
+  "id": "s3",
+  "title": "期权与利率互换定价",
+  "description": "统一 D0 曲线下的 Black–76、互换及不同估值日的合约价值",
+  "version": "1.1.0",
+  "dependsOn": ["s2"],
+  "feedsTo": []
+}
