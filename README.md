@@ -13,5 +13,6 @@
 - [@bicying](https://github.com/bicying)（维护者）
 - [@nsynsy2076-cmyk](https://github.com/nsynsy2076-cmyk)
 - [@Dempesy-han](https://github.com/Dempesy-han)
+- [@Winti-Yang](https://github.com/Winti-Yang)
 
 > 以上同学均为仓库协作者，拥有推送权限；提交合并后也会自动出现在 GitHub 的 Contributors 列表中。
