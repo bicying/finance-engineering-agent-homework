@@ -1,10 +1,14 @@
-# 保留文件的原始字节（项目内换行符不统一：多数 LF、少量 CRLF），
-# 避免跨平台 checkout 时整文件换行变化造成无意义的 diff。
+# 保留文件的原始字节（项目内换行符不统一），避免跨平台 checkout 时整文件换行变化造成无意义的 diff。
 * -text
 
-# 图片等二进制资源
+# 图片、字体与二进制资源
 *.png binary
 *.jpg binary
 *.jpeg binary
 *.webp binary
 *.gif binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary

@@ -1,19 +1,18 @@
-# 教师交付包副本：内容与主项目重复（仅用于打包发给老师），不纳入仓库，避免两份代码不同步
-金融工程智能体-1220-教师交付包/
-
-# 打包产物
-*.zip
-
 # 系统与缓存文件
 .DS_Store
 Thumbs.db
+desktop.ini
 __pycache__/
 *.pyc
+
+# 编辑器与工具本地配置
+.vscode/
+.idea/
 .workbuddy/
 
 # WorkBuddy 应用关联文件
 .wbapp_*
 
-# 编辑器本地配置
-.vscode/
-.idea/
+# 压缩包与 Office 临时文件
+*.zip
+~$*

@@ -1,10 +1,11 @@
 @echo off
+chcp 65001 >nul
 cd /d "%~dp0"
-where py >nul 2>nul
-if %errorlevel%==0 (
-  py -3 serve.py
+py -3 -c "import sys" >nul 2>nul
+if errorlevel 1 (
+  python "01 工作台程序\serve.py"
 ) else (
-  python serve.py
+  py -3 "01 工作台程序\serve.py"
 )
 if errorlevel 1 (
   echo.
